@@ -1,0 +1,15 @@
+{
+  "system": "LOPHIA CBT",
+  "edition": "FREE EDUCATION",
+  "schema_version": "1.0",
+  "version": "2.2",
+  "timezone": "Asia/Makassar",
+  "school": {
+    "npsn": "00000001",
+    "name": "PKBM Lophia Cyber School"
+  },
+  "exam_period": {
+    "name": "PERSIAPAN"
+  },
+  "exams": []
+}
