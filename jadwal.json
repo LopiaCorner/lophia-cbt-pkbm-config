@@ -3,13 +3,35 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
+  "generated_at": "2026-12-03T02:58:50.465Z",
   "timezone": "Asia/Makassar",
   "school": {
-    "npsn": "00000001",
-    "name": "PKBM Lophia Cyber School"
+    "npsn": "P9970396",
+    "name": "PKBM Lophia Cyber School",
+    "npsn_role": "INDUK",
+    "parent_name": "SKB PASANGKAYU"
   },
   "exam_period": {
-    "name": "PERSIAPAN"
+    "name": "SIMULASI"
   },
-  "exams": []
+  "exams": [
+    {
+      "id": "PKN-C5-2026-12-03-0500",
+      "subject_code": "PKN-C5",
+      "subject": "Pendidikan Pancasila",
+      "grade": "Paket C (Setara SMA) | Tingkat 5",
+      "period": "SIMULASI",
+      "date": "2026-12-03",
+      "start_time": "05:00",
+      "end_time": "23:59",
+      "duration_minutes": 15,
+      "active": true,
+      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSeglyLiZ9Sy9xHNMYXMytltG3fx7n3EJ1RakRqBwnnePWCvGg/viewform",
+      "prefill": {
+        "name": "entry.519493098",
+        "number": "entry.513075989",
+        "class": "entry.433124416"
+      }
+    }
+  ]
 }
