@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-03T02:58:50.465Z",
+  "generated_at": "2026-12-03T04:07:44.763Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -24,7 +24,7 @@
       "date": "2026-12-03",
       "start_time": "05:00",
       "end_time": "23:59",
-      "duration_minutes": 15,
+      "duration_minutes": 30,
       "active": true,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSeglyLiZ9Sy9xHNMYXMytltG3fx7n3EJ1RakRqBwnnePWCvGg/viewform",
       "prefill": {
