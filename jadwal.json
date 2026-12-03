@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-03T04:07:44.763Z",
+  "generated_at": "2026-12-03T07:53:35.000Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -31,6 +31,24 @@
         "name": "entry.519493098",
         "number": "entry.513075989",
         "class": "entry.433124416"
+      }
+    },
+    {
+      "id": "BIN-B4-2026-12-03-0500",
+      "subject_code": "BIN-B4",
+      "subject": "Bahasa Indonesia",
+      "grade": "Paket B (Setara SMP) | Tingkat 4",
+      "period": "SIMULASI",
+      "date": "2026-12-03",
+      "start_time": "05:00",
+      "end_time": "23:59",
+      "duration_minutes": 60,
+      "active": true,
+      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSc96AP2jTDDlUCsOjyQonQ5AiRWSTUD8yhpv6tIgALZ22lyTA/viewform",
+      "prefill": {
+        "name": "entry.10990358",
+        "number": "entry.759551984",
+        "class": "entry.1790661495"
       }
     }
   ]
