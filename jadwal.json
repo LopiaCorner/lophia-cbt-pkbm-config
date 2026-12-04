@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-04T09:49:02.413Z",
+  "generated_at": "2026-12-04T21:28:43.730Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -16,12 +16,12 @@
   },
   "exams": [
     {
-      "id": "PKN-C5-2026-12-03-0500",
+      "id": "PKN-C5-2026-12-05-0500",
       "subject_code": "PKN-C5",
       "subject": "Pendidikan Pancasila",
       "grade": "Paket C (Setara SMA) | Tingkat 5",
-      "period": "SIMULASI",
-      "date": "2026-12-03",
+      "period": "PAS-2026",
+      "date": "2026-12-05",
       "start_time": "05:00",
       "end_time": "23:59",
       "duration_minutes": 30,
@@ -34,12 +34,12 @@
       }
     },
     {
-      "id": "BIN-B4-2026-12-03-0500",
+      "id": "BIN-B4-2026-12-05-0500",
       "subject_code": "BIN-B4",
       "subject": "Bahasa Indonesia",
       "grade": "Paket B (Setara SMP) | Tingkat 4",
-      "period": "SIMULASI",
-      "date": "2026-12-03",
+      "period": "PAS-2026",
+      "date": "2026-12-05",
       "start_time": "05:00",
       "end_time": "23:59",
       "duration_minutes": 60,
@@ -52,12 +52,12 @@
       }
     },
     {
-      "id": "MTK-B3-2026-12-04-0500",
+      "id": "MTK-B3-2026-12-05-0500",
       "subject_code": "MTK-B3",
       "subject": "Matematika",
       "grade": "Paket A (Setara SD) | Tingkat 3",
-      "period": "SIMULASI",
-      "date": "2026-12-04",
+      "period": "PAS-2026",
+      "date": "2026-12-05",
       "start_time": "05:00",
       "end_time": "23:59",
       "duration_minutes": 60,
