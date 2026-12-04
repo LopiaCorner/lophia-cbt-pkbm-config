@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-04T08:25:04.168Z",
+  "generated_at": "2026-12-04T09:49:02.413Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -49,6 +49,24 @@
         "name": "entry.10990358",
         "number": "entry.759551984",
         "class": "entry.1790661495"
+      }
+    },
+    {
+      "id": "MTK-B3-2026-12-04-0500",
+      "subject_code": "MTK-B3",
+      "subject": "Matematika",
+      "grade": "Paket A (Setara SD) | Tingkat 3",
+      "period": "SIMULASI",
+      "date": "2026-12-04",
+      "start_time": "05:00",
+      "end_time": "23:59",
+      "duration_minutes": 60,
+      "active": true,
+      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScZ-3lv5dRr7GIk2cOHrQLzOK7U6XnsqRBiqM-0W6dy7Q_2-g/viewform",
+      "prefill": {
+        "name": "entry.1533598366",
+        "number": "entry.1324456749",
+        "class": "entry.1158332873"
       }
     }
   ]
