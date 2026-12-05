@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-05T22:31:27.928Z",
+  "generated_at": "2026-12-05T23:08:47.795Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -229,6 +229,24 @@
         "name": "entry.471402761",
         "number": "entry.1250721024",
         "class": "entry.63459884"
+      }
+    },
+    {
+      "id": "IPA-A3-2026-12-06-0700",
+      "subject_code": "IPA-A3",
+      "subject": "Ilmu Pengetahuan Alam",
+      "grade": "Paket A (Setara SD) | Tingkat 3",
+      "period": "PAS-2026",
+      "date": "2026-12-06",
+      "start_time": "07:00",
+      "end_time": "23:59",
+      "duration_minutes": 90,
+      "active": true,
+      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSf1r4H0kbE3bW0iKvkZ_bephMDYXCB4leBHFSb1O_V9sAXIdw/viewform",
+      "prefill": {
+        "name": "entry.431413730",
+        "number": "entry.1962653676",
+        "class": "entry.984172557"
       }
     }
   ]
