@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-05T06:31:02.095Z",
+  "generated_at": "2026-12-05T06:34:09.872Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -70,12 +70,12 @@
       }
     },
     {
-      "id": "BINA-A3-2026-12-06-0500",
+      "id": "BINA-A3-2026-12-05-0500",
       "subject_code": "BINA-A3",
       "subject": "Bahasa Indonesia",
       "grade": "Paket A (Setara SD) | Tingkat 3",
       "period": "PAS-2027",
-      "date": "2026-12-06",
+      "date": "2026-12-05",
       "start_time": "05:00",
       "end_time": "23:59",
       "duration_minutes": 60,
