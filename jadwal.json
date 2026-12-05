@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-05T08:40:42.808Z",
+  "generated_at": "2026-12-05T09:04:41.576Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -103,6 +103,24 @@
         "name": "entry.610367522",
         "number": "entry.1461835302",
         "class": "entry.578962437"
+      }
+    },
+    {
+      "id": "PAI-C5-2026-12-05-0500",
+      "subject_code": "PAI-C5",
+      "subject": "Pendidikan Agama Islam dan Budi Pekerti",
+      "grade": "Paket C (Setara SMA) | Tingkat 5",
+      "period": "PAS-2026",
+      "date": "2026-12-05",
+      "start_time": "05:00",
+      "end_time": "23:59",
+      "duration_minutes": 60,
+      "active": true,
+      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScDTWQxwzMd36FI-hOfj-G5jjJbD0iQQ7MdTsv5JN5a6jpGJQ/viewform",
+      "prefill": {
+        "name": "entry.1489171814",
+        "number": "entry.1312663267",
+        "class": "entry.55677204"
       }
     }
   ]
