@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-05T21:41:38.941Z",
+  "generated_at": "2026-12-05T22:31:27.928Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -211,6 +211,24 @@
         "name": "entry.1238494527",
         "number": "entry.1327034767",
         "class": "entry.1362013228"
+      }
+    },
+    {
+      "id": "PJOK-A3-2026-12-06-0700",
+      "subject_code": "PJOK-A3",
+      "subject": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+      "grade": "Paket A (Setara SD) | Tingkat 3",
+      "period": "PAS-2026",
+      "date": "2026-12-06",
+      "start_time": "07:00",
+      "end_time": "23:59",
+      "duration_minutes": 90,
+      "active": true,
+      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSdlx9VA2s99NN86xsY7WHIYUrx8T3O6i4y7-3wa4ie9hnU_xw/viewform",
+      "prefill": {
+        "name": "entry.471402761",
+        "number": "entry.1250721024",
+        "class": "entry.63459884"
       }
     }
   ]
