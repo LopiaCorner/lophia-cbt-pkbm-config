@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-05T12:32:20.926Z",
+  "generated_at": "2026-12-05T13:15:54.667Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -175,6 +175,24 @@
         "name": "entry.438642958",
         "number": "entry.186087127",
         "class": "entry.1520282226"
+      }
+    },
+    {
+      "id": "IPS-C5-2026-12-06-0500",
+      "subject_code": "IPS-C5",
+      "subject": "Ilmu Pengetahuan Sosial",
+      "grade": "Paket C (Setara SMA) | Tingkat 5",
+      "period": "PAS-2026",
+      "date": "2026-12-06",
+      "start_time": "05:00",
+      "end_time": "23:59",
+      "duration_minutes": 90,
+      "active": true,
+      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScIGbcR1wLbcBhUOZfFSQLhusPmwnk6NlV2-o-sjsjUQpktmg/viewform",
+      "prefill": {
+        "name": "entry.140076183",
+        "number": "entry.1130974301",
+        "class": "entry.285107599"
       }
     }
   ]
