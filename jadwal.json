@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-05T13:15:54.667Z",
+  "generated_at": "2026-12-05T13:58:13.381Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -193,6 +193,24 @@
         "name": "entry.140076183",
         "number": "entry.1130974301",
         "class": "entry.285107599"
+      }
+    },
+    {
+      "id": "PJOK-C5-2026-12-07-0500",
+      "subject_code": "PJOK-C5",
+      "subject": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+      "grade": "Paket C (Setara SMA) | Tingkat 5",
+      "period": "PAS-2026",
+      "date": "2026-12-07",
+      "start_time": "05:00",
+      "end_time": "23:59",
+      "duration_minutes": 90,
+      "active": true,
+      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSdlzt26V_56IgrM5BNmLD5SoWI6q9xduLi_gtI0yKXoHOWbZQ/viewform",
+      "prefill": {
+        "name": "entry.1238494527",
+        "number": "entry.1327034767",
+        "class": "entry.1362013228"
       }
     }
   ]
