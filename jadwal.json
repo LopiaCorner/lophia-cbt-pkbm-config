@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-05T06:34:38.983Z",
+  "generated_at": "2026-12-05T08:34:25.116Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -74,7 +74,7 @@
       "subject_code": "BINA-A3",
       "subject": "Bahasa Indonesia",
       "grade": "Paket A (Setara SD) | Tingkat 3",
-      "period": "PAS-2027",
+      "period": "PAS-2026",
       "date": "2026-12-05",
       "start_time": "05:00",
       "end_time": "23:59",
@@ -85,6 +85,24 @@
         "name": "entry.1171735749",
         "number": "entry.94234391",
         "class": "entry.1654131710"
+      }
+    },
+    {
+      "id": "INFO-C5-2026-12-05-0500",
+      "subject_code": "INFO-C5",
+      "subject": "informatika",
+      "grade": "Paket C (Setara SMA) | Tingkat 5",
+      "period": "PAS-2026",
+      "date": "2026-12-05",
+      "start_time": "05:00",
+      "end_time": "23:59",
+      "duration_minutes": 60,
+      "active": true,
+      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSd6u-EnUphsl0NElZLc1t_BIn0rNeZ62yMMusKYWNaC7_WeDA/viewform",
+      "prefill": {
+        "name": "entry.610367522",
+        "number": "entry.1461835302",
+        "class": "entry.578962437"
       }
     }
   ]
