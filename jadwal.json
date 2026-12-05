@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-05T09:33:26.583Z",
+  "generated_at": "2026-12-05T12:00:11.264Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -139,6 +139,24 @@
         "name": "entry.1456915490",
         "number": "entry.536175979",
         "class": "entry.1547630263"
+      }
+    },
+    {
+      "id": "PKN-B4-2026-12-05-0500",
+      "subject_code": "PKN-B4",
+      "subject": "Pendidikan Pancasila",
+      "grade": "Paket B (Setara SMP) | Tingkat 4",
+      "period": "PAS-2026",
+      "date": "2026-12-05",
+      "start_time": "05:00",
+      "end_time": "23:59",
+      "duration_minutes": 60,
+      "active": true,
+      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSc6y887DJeVheOo4yICZE_rp-2iAqKEqvVgKO6O2xfQRRb1Rw/viewform",
+      "prefill": {
+        "name": "entry.673159848",
+        "number": "entry.66091887",
+        "class": "entry.1600664811"
       }
     }
   ]
