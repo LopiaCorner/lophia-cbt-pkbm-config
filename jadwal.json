@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-05T12:00:11.264Z",
+  "generated_at": "2026-12-05T12:32:20.926Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -24,7 +24,7 @@
       "date": "2026-12-05",
       "start_time": "05:00",
       "end_time": "23:59",
-      "duration_minutes": 30,
+      "duration_minutes": 90,
       "active": true,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSeglyLiZ9Sy9xHNMYXMytltG3fx7n3EJ1RakRqBwnnePWCvGg/viewform",
       "prefill": {
@@ -42,7 +42,7 @@
       "date": "2026-12-05",
       "start_time": "05:00",
       "end_time": "23:59",
-      "duration_minutes": 60,
+      "duration_minutes": 90,
       "active": true,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSc96AP2jTDDlUCsOjyQonQ5AiRWSTUD8yhpv6tIgALZ22lyTA/viewform",
       "prefill": {
@@ -60,7 +60,7 @@
       "date": "2026-12-05",
       "start_time": "05:00",
       "end_time": "23:59",
-      "duration_minutes": 60,
+      "duration_minutes": 90,
       "active": true,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScZ-3lv5dRr7GIk2cOHrQLzOK7U6XnsqRBiqM-0W6dy7Q_2-g/viewform",
       "prefill": {
@@ -78,7 +78,7 @@
       "date": "2026-12-05",
       "start_time": "05:00",
       "end_time": "23:59",
-      "duration_minutes": 60,
+      "duration_minutes": 90,
       "active": true,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSfmrYtvB3dqxHlzZKuU3-75qrAALkFAQQ1UlVbFEdJ20Yjdkg/viewform",
       "prefill": {
@@ -96,7 +96,7 @@
       "date": "2026-12-05",
       "start_time": "05:00",
       "end_time": "23:59",
-      "duration_minutes": 60,
+      "duration_minutes": 90,
       "active": true,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSd6u-EnUphsl0NElZLc1t_BIn0rNeZ62yMMusKYWNaC7_WeDA/viewform",
       "prefill": {
@@ -114,7 +114,7 @@
       "date": "2026-12-05",
       "start_time": "05:00",
       "end_time": "23:59",
-      "duration_minutes": 60,
+      "duration_minutes": 90,
       "active": true,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScDTWQxwzMd36FI-hOfj-G5jjJbD0iQQ7MdTsv5JN5a6jpGJQ/viewform",
       "prefill": {
@@ -132,7 +132,7 @@
       "date": "2026-12-05",
       "start_time": "05:00",
       "end_time": "23:59",
-      "duration_minutes": 60,
+      "duration_minutes": 90,
       "active": true,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSfLMoinnzkWSijaxdEtwOM2JYmmMgWqEOOMPaqJD5Nb-Ihhxw/viewform",
       "prefill": {
@@ -150,13 +150,31 @@
       "date": "2026-12-05",
       "start_time": "05:00",
       "end_time": "23:59",
-      "duration_minutes": 60,
+      "duration_minutes": 90,
       "active": true,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSc6y887DJeVheOo4yICZE_rp-2iAqKEqvVgKO6O2xfQRRb1Rw/viewform",
       "prefill": {
         "name": "entry.673159848",
         "number": "entry.66091887",
         "class": "entry.1600664811"
+      }
+    },
+    {
+      "id": "MTK-C5-2026-12-05-0500",
+      "subject_code": "MTK-C5",
+      "subject": "Matematika",
+      "grade": "Paket C (Setara SMA) | Tingkat 5",
+      "period": "PAS-2026",
+      "date": "2026-12-05",
+      "start_time": "05:00",
+      "end_time": "23:59",
+      "duration_minutes": 90,
+      "active": true,
+      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSezYfK2Wkn8lQLoOC4KGfVTX9iYJ3Sj1Wn_OhS4Xri2fuQb5A/viewform",
+      "prefill": {
+        "name": "entry.438642958",
+        "number": "entry.186087127",
+        "class": "entry.1520282226"
       }
     }
   ]
