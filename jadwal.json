@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-04T21:28:43.730Z",
+  "generated_at": "2026-12-05T06:11:08.177Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -55,7 +55,7 @@
       "id": "MTK-B3-2026-12-05-0500",
       "subject_code": "MTK-B3",
       "subject": "Matematika",
-      "grade": "Paket A (Setara SD) | Tingkat 3",
+      "grade": "Paket B (Setara SMP) | Tingkat 3",
       "period": "PAS-2026",
       "date": "2026-12-05",
       "start_time": "05:00",
@@ -67,6 +67,24 @@
         "name": "entry.1533598366",
         "number": "entry.1324456749",
         "class": "entry.1158332873"
+      }
+    },
+    {
+      "id": "BINA-A3-2026-12-06-0500",
+      "subject_code": "BINA-A3",
+      "subject": "Bahasa Indonesia",
+      "grade": "Paket A (Setara SD) | Tingkat 3",
+      "period": "PAS-2027",
+      "date": "2026-12-06",
+      "start_time": "05:00",
+      "end_time": "23:59",
+      "duration_minutes": 60,
+      "active": true,
+      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSfmrYtvB3dqxHlzZKuU3-75qrAALkFAQQ1UlVbFEdJ20Yjdkg/viewform",
+      "prefill": {
+        "name": "entry.1171735749",
+        "number": "entry.94234391",
+        "class": "entry.1654131710"
       }
     }
   ]
