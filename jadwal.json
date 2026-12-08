@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-08T09:20:21.001Z",
+  "generated_at": "2026-12-08T09:58:57.555Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -265,6 +265,24 @@
         "name": "entry.2120813851",
         "number": "entry.2127045772",
         "class": "entry.892207594"
+      }
+    },
+    {
+      "id": "SEJ-C5-2026-12-08-0702",
+      "subject_code": "SEJ-C5",
+      "subject": "Sejarah",
+      "grade": "Paket C (Setara SMA) | Tingkat 5",
+      "period": "PAS-2026",
+      "date": "2026-12-08",
+      "start_time": "07:02",
+      "end_time": "23:59",
+      "duration_minutes": 90,
+      "active": true,
+      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSe12AJ8z0FrcwxwTQuU8FAkyYU86YuFt1JOKayOV8Xti8ACqg/viewform",
+      "prefill": {
+        "name": "entry.16939629",
+        "number": "entry.1686920649",
+        "class": "entry.697116148"
       }
     }
   ]
