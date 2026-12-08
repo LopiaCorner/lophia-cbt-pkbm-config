@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-08T10:32:13.301Z",
+  "generated_at": "2026-12-08T12:48:23.903Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -250,13 +250,13 @@
       }
     },
     {
-      "id": "SOS-C6-2026-12-07-0701",
+      "id": "SOS-C6-2026-12-07-0700",
       "subject_code": "SOS-C6",
       "subject": "Sosiologi",
       "grade": "Paket C (Setara SMA) | Tingkat 6",
       "period": "PAS-2026",
       "date": "2026-12-07",
-      "start_time": "07:01",
+      "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
       "active": true,
@@ -268,13 +268,13 @@
       }
     },
     {
-      "id": "SEJ-C5-2026-12-08-0702",
+      "id": "SEJ-C5-2026-12-08-0700",
       "subject_code": "SEJ-C5",
       "subject": "Sejarah",
       "grade": "Paket C (Setara SMA) | Tingkat 5",
       "period": "PAS-2026",
       "date": "2026-12-08",
-      "start_time": "07:02",
+      "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
       "active": true,
@@ -283,6 +283,24 @@
         "name": "entry.16939629",
         "number": "entry.1686920649",
         "class": "entry.697116148"
+      }
+    },
+    {
+      "id": "SENI-C5-2026-12-08-0700",
+      "subject_code": "SENI-C5",
+      "subject": "Seni dan Budaya",
+      "grade": "Paket C (Setara SMA) | Tingkat 5",
+      "period": "PAS-2026",
+      "date": "2026-12-08",
+      "start_time": "07:00",
+      "end_time": "23:59",
+      "duration_minutes": 90,
+      "active": true,
+      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScRRrnug_jBWkQjJsUSvIDxE9ad3ZnPORT94i-rvGzuQ9SWOw/viewform",
+      "prefill": {
+        "name": "entry.433317307",
+        "number": "entry.1246307115",
+        "class": "entry.300540453"
       }
     }
   ]
