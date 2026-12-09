@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-09T08:35:35.466Z",
+  "generated_at": "2026-12-09T08:52:47.189Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -319,6 +319,24 @@
         "name": "entry.1856339325",
         "number": "entry.1750356871",
         "class": "entry.462226615"
+      }
+    },
+    {
+      "id": "TIK-C6-2026-12-09-0700",
+      "subject_code": "TIK-C6",
+      "subject": "iformatika",
+      "grade": "Paket C (Setara SMA) | Tingkat 6",
+      "period": "PAS-2026",
+      "date": "2026-12-09",
+      "start_time": "07:00",
+      "end_time": "23:59",
+      "duration_minutes": 90,
+      "active": true,
+      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSfm5MCW64AN_8V-F11Rmuy6buL_hFNboywTqEc4kK25prTDSQ/viewform",
+      "prefill": {
+        "name": "entry.1457484218",
+        "number": "entry.1489662284",
+        "class": "entry.2099059358"
       }
     }
   ]
