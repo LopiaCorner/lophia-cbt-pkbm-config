@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-08T20:35:00.811Z",
+  "generated_at": "2026-12-09T00:43:38.577Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -16,12 +16,12 @@
   },
   "exams": [
     {
-      "id": "PKN-C5-2026-12-06-0700",
+      "id": "PKN-C5-2026-12-09-0700",
       "subject_code": "PKN-C5",
       "subject": "Pendidikan Pancasila",
       "grade": "Paket C (Setara SMA) | Tingkat 5",
       "period": "PAS-2026",
-      "date": "2026-12-06",
+      "date": "2026-12-09",
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
@@ -34,12 +34,12 @@
       }
     },
     {
-      "id": "BIN-B4-2026-12-06-0700",
+      "id": "BIN-B4-2026-12-09-0700",
       "subject_code": "BIN-B4",
       "subject": "Bahasa Indonesia",
       "grade": "Paket B (Setara SMP) | Tingkat 4",
       "period": "PAS-2026",
-      "date": "2026-12-06",
+      "date": "2026-12-09",
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
@@ -52,12 +52,12 @@
       }
     },
     {
-      "id": "MTK-B3-2026-12-06-0700",
+      "id": "MTK-B3-2026-12-09-0700",
       "subject_code": "MTK-B3",
       "subject": "Matematika",
       "grade": "Paket B (Setara SMP) | Tingkat 3",
       "period": "PAS-2026",
-      "date": "2026-12-06",
+      "date": "2026-12-09",
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
@@ -70,12 +70,12 @@
       }
     },
     {
-      "id": "BINA-A3-2026-12-06-0700",
+      "id": "BINA-A3-2026-12-09-0700",
       "subject_code": "BINA-A3",
       "subject": "Bahasa Indonesia",
       "grade": "Paket A (Setara SD) | Tingkat 3",
       "period": "PAS-2026",
-      "date": "2026-12-06",
+      "date": "2026-12-09",
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
@@ -88,12 +88,12 @@
       }
     },
     {
-      "id": "INFO-C5-2026-12-06-0700",
+      "id": "INFO-C5-2026-12-09-0700",
       "subject_code": "INFO-C5",
       "subject": "informatika",
       "grade": "Paket C (Setara SMA) | Tingkat 5",
       "period": "PAS-2026",
-      "date": "2026-12-06",
+      "date": "2026-12-09",
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
@@ -106,12 +106,12 @@
       }
     },
     {
-      "id": "PAI-C5-2026-12-06-0700",
+      "id": "PAI-C5-2026-12-09-0700",
       "subject_code": "PAI-C5",
       "subject": "Pendidikan Agama Islam dan Budi Pekerti",
       "grade": "Paket C (Setara SMA) | Tingkat 5",
       "period": "PAS-2026",
-      "date": "2026-12-06",
+      "date": "2026-12-09",
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
@@ -124,12 +124,12 @@
       }
     },
     {
-      "id": "IPA-B3-2026-12-06-0700",
+      "id": "IPA-B3-2026-12-09-0700",
       "subject_code": "IPA-B3",
       "subject": "Ilmu Pengetahuan Alam",
       "grade": "Paket B (Setara SMP) | Tingkat 3",
       "period": "PAS-2026",
-      "date": "2026-12-06",
+      "date": "2026-12-09",
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
@@ -142,12 +142,12 @@
       }
     },
     {
-      "id": "PKN-B4-2026-12-06-0700",
+      "id": "PKN-B4-2026-12-09-0700",
       "subject_code": "PKN-B4",
       "subject": "Pendidikan Pancasila",
       "grade": "Paket B (Setara SMP) | Tingkat 4",
       "period": "PAS-2026",
-      "date": "2026-12-06",
+      "date": "2026-12-09",
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
@@ -160,12 +160,12 @@
       }
     },
     {
-      "id": "MTK-C5-2026-12-06-0700",
+      "id": "MTK-C5-2026-12-09-0700",
       "subject_code": "MTK-C5",
       "subject": "Matematika",
       "grade": "Paket C (Setara SMA) | Tingkat 5",
       "period": "PAS-2026",
-      "date": "2026-12-06",
+      "date": "2026-12-09",
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
@@ -178,12 +178,12 @@
       }
     },
     {
-      "id": "IPS-C5-2026-12-06-0700",
+      "id": "IPS-C5-2026-12-09-0700",
       "subject_code": "IPS-C5",
       "subject": "Ilmu Pengetahuan Sosial",
       "grade": "Paket C (Setara SMA) | Tingkat 5",
       "period": "PAS-2026",
-      "date": "2026-12-06",
+      "date": "2026-12-09",
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
@@ -196,12 +196,12 @@
       }
     },
     {
-      "id": "PJOK-C5-2026-12-06-0700",
+      "id": "PJOK-C5-2026-12-09-0700",
       "subject_code": "PJOK-C5",
       "subject": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
       "grade": "Paket C (Setara SMA) | Tingkat 5",
       "period": "PAS-2026",
-      "date": "2026-12-06",
+      "date": "2026-12-09",
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
@@ -214,12 +214,12 @@
       }
     },
     {
-      "id": "PJOK-A3-2026-12-06-0700",
+      "id": "PJOK-A3-2026-12-09-0700",
       "subject_code": "PJOK-A3",
       "subject": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
       "grade": "Paket A (Setara SD) | Tingkat 3",
       "period": "PAS-2026",
-      "date": "2026-12-06",
+      "date": "2026-12-09",
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
@@ -232,12 +232,12 @@
       }
     },
     {
-      "id": "IPA-A3-2026-12-06-0700",
+      "id": "IPA-A3-2026-12-09-0700",
       "subject_code": "IPA-A3",
       "subject": "Ilmu Pengetahuan Alam",
       "grade": "Paket A (Setara SD) | Tingkat 3",
       "period": "PAS-2026",
-      "date": "2026-12-06",
+      "date": "2026-12-09",
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
@@ -250,12 +250,12 @@
       }
     },
     {
-      "id": "SOS-C6-2026-12-07-0700",
+      "id": "SOS-C6-2026-12-09-0700",
       "subject_code": "SOS-C6",
       "subject": "Sosiologi",
       "grade": "Paket C (Setara SMA) | Tingkat 6",
       "period": "PAS-2026",
-      "date": "2026-12-07",
+      "date": "2026-12-09",
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
@@ -268,12 +268,12 @@
       }
     },
     {
-      "id": "SEJ-C5-2026-12-08-0700",
+      "id": "SEJ-C5-2026-12-09-0700",
       "subject_code": "SEJ-C5",
       "subject": "Sejarah",
       "grade": "Paket C (Setara SMA) | Tingkat 5",
       "period": "PAS-2026",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
