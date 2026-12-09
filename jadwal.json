@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-09T00:52:55.003Z",
+  "generated_at": "2026-12-09T08:35:35.466Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -286,13 +286,13 @@
       }
     },
     {
-      "id": "SENI-C5-2026-12-09-0300",
+      "id": "SENI-C5-2026-12-09-0700",
       "subject_code": "SENI-C5",
       "subject": "Seni dan Budaya",
       "grade": "Paket C (Setara SMA) | Tingkat 5",
       "period": "PAS-2026",
       "date": "2026-12-09",
-      "start_time": "03:00",
+      "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
       "active": true,
@@ -301,6 +301,24 @@
         "name": "entry.433317307",
         "number": "entry.1246307115",
         "class": "entry.300540453"
+      }
+    },
+    {
+      "id": "PKWU-C6-2026-12-09-0700",
+      "subject_code": "PKWU-C6",
+      "subject": "Prakarya dan Kewirausahaan",
+      "grade": "Paket C (Setara SMA) | Tingkat 6",
+      "period": "PAS-2026",
+      "date": "2026-12-09",
+      "start_time": "07:00",
+      "end_time": "23:59",
+      "duration_minutes": 90,
+      "active": true,
+      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSeT4fMYbL2wE6NS5iCXhmcHMj_2GCuJfwZBhPiCkZlFGHirlQ/viewform",
+      "prefill": {
+        "name": "entry.1856339325",
+        "number": "entry.1750356871",
+        "class": "entry.462226615"
       }
     }
   ]
