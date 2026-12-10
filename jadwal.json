@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-09T21:32:45.637Z",
+  "generated_at": "2026-12-10T01:59:07.134Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -25,7 +25,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": true,
+      "active": false,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSeglyLiZ9Sy9xHNMYXMytltG3fx7n3EJ1RakRqBwnnePWCvGg/viewform",
       "prefill": {
         "name": "entry.519493098",
@@ -43,7 +43,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": true,
+      "active": false,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSc96AP2jTDDlUCsOjyQonQ5AiRWSTUD8yhpv6tIgALZ22lyTA/viewform",
       "prefill": {
         "name": "entry.10990358",
@@ -61,7 +61,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": true,
+      "active": false,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScZ-3lv5dRr7GIk2cOHrQLzOK7U6XnsqRBiqM-0W6dy7Q_2-g/viewform",
       "prefill": {
         "name": "entry.1533598366",
@@ -79,7 +79,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": true,
+      "active": false,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSfmrYtvB3dqxHlzZKuU3-75qrAALkFAQQ1UlVbFEdJ20Yjdkg/viewform",
       "prefill": {
         "name": "entry.1171735749",
@@ -97,7 +97,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": true,
+      "active": false,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSd6u-EnUphsl0NElZLc1t_BIn0rNeZ62yMMusKYWNaC7_WeDA/viewform",
       "prefill": {
         "name": "entry.610367522",
@@ -115,7 +115,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": true,
+      "active": false,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScDTWQxwzMd36FI-hOfj-G5jjJbD0iQQ7MdTsv5JN5a6jpGJQ/viewform",
       "prefill": {
         "name": "entry.1489171814",
@@ -133,7 +133,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": true,
+      "active": false,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSfLMoinnzkWSijaxdEtwOM2JYmmMgWqEOOMPaqJD5Nb-Ihhxw/viewform",
       "prefill": {
         "name": "entry.1456915490",
@@ -151,7 +151,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": true,
+      "active": false,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSc6y887DJeVheOo4yICZE_rp-2iAqKEqvVgKO6O2xfQRRb1Rw/viewform",
       "prefill": {
         "name": "entry.673159848",
@@ -169,7 +169,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": true,
+      "active": false,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSezYfK2Wkn8lQLoOC4KGfVTX9iYJ3Sj1Wn_OhS4Xri2fuQb5A/viewform",
       "prefill": {
         "name": "entry.438642958",
@@ -187,7 +187,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": true,
+      "active": false,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScIGbcR1wLbcBhUOZfFSQLhusPmwnk6NlV2-o-sjsjUQpktmg/viewform",
       "prefill": {
         "name": "entry.140076183",
@@ -205,7 +205,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": true,
+      "active": false,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSdlzt26V_56IgrM5BNmLD5SoWI6q9xduLi_gtI0yKXoHOWbZQ/viewform",
       "prefill": {
         "name": "entry.1238494527",
@@ -223,7 +223,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": true,
+      "active": false,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSdlx9VA2s99NN86xsY7WHIYUrx8T3O6i4y7-3wa4ie9hnU_xw/viewform",
       "prefill": {
         "name": "entry.471402761",
@@ -241,7 +241,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": true,
+      "active": false,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSf1r4H0kbE3bW0iKvkZ_bephMDYXCB4leBHFSb1O_V9sAXIdw/viewform",
       "prefill": {
         "name": "entry.431413730",
@@ -259,7 +259,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": true,
+      "active": false,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSeiY_lf_iaaMm2eOwifLoIkI6GEnA9QP-SexNJuMnaj6MctaA/viewform",
       "prefill": {
         "name": "entry.2120813851",
@@ -277,7 +277,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": true,
+      "active": false,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSe12AJ8z0FrcwxwTQuU8FAkyYU86YuFt1JOKayOV8Xti8ACqg/viewform",
       "prefill": {
         "name": "entry.16939629",
@@ -295,7 +295,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": true,
+      "active": false,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScRRrnug_jBWkQjJsUSvIDxE9ad3ZnPORT94i-rvGzuQ9SWOw/viewform",
       "prefill": {
         "name": "entry.433317307",
@@ -313,7 +313,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": true,
+      "active": false,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSeT4fMYbL2wE6NS5iCXhmcHMj_2GCuJfwZBhPiCkZlFGHirlQ/viewform",
       "prefill": {
         "name": "entry.1856339325",
@@ -331,7 +331,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": true,
+      "active": false,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSfm5MCW64AN_8V-F11Rmuy6buL_hFNboywTqEc4kK25prTDSQ/viewform",
       "prefill": {
         "name": "entry.1457484218",
@@ -349,7 +349,7 @@
       "start_time": "05:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": true,
+      "active": false,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSf7ple5-dbBc_8NuvCxS9aymXN4fDZfSsEYe6zR1jgV2kxVuA/viewform",
       "prefill": {
         "name": "entry.440095370",
@@ -367,7 +367,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": true,
+      "active": false,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSdBW40k3KFMEX_jadSOH71v4_gjteCaB5brEWOlikkhUvBHQA/viewform",
       "prefill": {
         "name": "entry.2004137274",
