@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-10T01:59:07.134Z",
+  "generated_at": "2026-12-10T09:29:00.212Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -295,7 +295,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": false,
+      "active": true,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScRRrnug_jBWkQjJsUSvIDxE9ad3ZnPORT94i-rvGzuQ9SWOw/viewform",
       "prefill": {
         "name": "entry.433317307",
@@ -313,7 +313,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": false,
+      "active": true,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSeT4fMYbL2wE6NS5iCXhmcHMj_2GCuJfwZBhPiCkZlFGHirlQ/viewform",
       "prefill": {
         "name": "entry.1856339325",
@@ -331,7 +331,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": false,
+      "active": true,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSfm5MCW64AN_8V-F11Rmuy6buL_hFNboywTqEc4kK25prTDSQ/viewform",
       "prefill": {
         "name": "entry.1457484218",
@@ -349,7 +349,7 @@
       "start_time": "05:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": false,
+      "active": true,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSf7ple5-dbBc_8NuvCxS9aymXN4fDZfSsEYe6zR1jgV2kxVuA/viewform",
       "prefill": {
         "name": "entry.440095370",
@@ -367,7 +367,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": false,
+      "active": true,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSdBW40k3KFMEX_jadSOH71v4_gjteCaB5brEWOlikkhUvBHQA/viewform",
       "prefill": {
         "name": "entry.2004137274",
