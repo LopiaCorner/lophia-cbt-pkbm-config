@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-10T09:29:00.212Z",
+  "generated_at": "2026-12-10T10:02:17.848Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -304,27 +304,9 @@
       }
     },
     {
-      "id": "PKWU-C6-2026-12-10-0700",
-      "subject_code": "PKWU-C6",
-      "subject": "Prakarya dan Kewirausahaan",
-      "grade": "Paket C (Setara SMA) | Tingkat 6",
-      "period": "PAS-2026",
-      "date": "2026-12-10",
-      "start_time": "07:00",
-      "end_time": "23:59",
-      "duration_minutes": 90,
-      "active": true,
-      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSeT4fMYbL2wE6NS5iCXhmcHMj_2GCuJfwZBhPiCkZlFGHirlQ/viewform",
-      "prefill": {
-        "name": "entry.1856339325",
-        "number": "entry.1750356871",
-        "class": "entry.462226615"
-      }
-    },
-    {
       "id": "TIK-C6-2026-12-10-0700",
       "subject_code": "TIK-C6",
-      "subject": "iformatika",
+      "subject": "Iformatika",
       "grade": "Paket C (Setara SMA) | Tingkat 6",
       "period": "PAS-2026",
       "date": "2026-12-10",
