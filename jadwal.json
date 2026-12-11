@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-11T05:25:00.353Z",
+  "generated_at": "2026-12-11T07:21:20.505Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -355,6 +355,24 @@
         "name": "entry.2004137274",
         "number": "entry.496408321",
         "class": "entry.556241215"
+      }
+    },
+    {
+      "id": "BINA-C5-2026-12-11-0700",
+      "subject_code": "BINA-C5",
+      "subject": "Bahasa Indonesia",
+      "grade": "Paket C (Setara SMA) | Tingkat 5",
+      "period": "PAS-2026",
+      "date": "2026-12-11",
+      "start_time": "07:00",
+      "end_time": "23:59",
+      "duration_minutes": 90,
+      "active": true,
+      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSc1_QBVgeBVIZr63AfD490ZmNBo6z8VOcjYO2JRkXUfd3it4g/viewform",
+      "prefill": {
+        "name": "entry.1942505520",
+        "number": "entry.1960841562",
+        "class": "entry.589994206"
       }
     }
   ]
