@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-11T01:23:56.269Z",
+  "generated_at": "2026-12-11T01:43:22.862Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -322,13 +322,13 @@
       }
     },
     {
-      "id": "ENG-C5-2026-12-11-0500",
+      "id": "ENG-C5-2026-12-11-0700",
       "subject_code": "ENG-C5",
       "subject": "Bahasa Inggris",
       "grade": "Paket C (Setara SMA) | Tingkat 5",
       "period": "PAS-2026",
       "date": "2026-12-11",
-      "start_time": "05:00",
+      "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
       "active": true,
