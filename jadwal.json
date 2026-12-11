@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-11T01:23:05.529Z",
+  "generated_at": "2026-12-11T01:23:56.269Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -286,12 +286,12 @@
       }
     },
     {
-      "id": "SENI-C5-2026-12-10-0700",
+      "id": "SENI-C5-2026-12-11-0700",
       "subject_code": "SENI-C5",
       "subject": "Seni dan Budaya",
       "grade": "Paket C (Setara SMA) | Tingkat 5",
       "period": "PAS-2026",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
@@ -304,12 +304,12 @@
       }
     },
     {
-      "id": "TIK-C6-2026-12-10-0700",
+      "id": "TIK-C6-2026-12-11-0700",
       "subject_code": "TIK-C6",
       "subject": "Iformatika",
       "grade": "Paket C (Setara SMA) | Tingkat 6",
       "period": "PAS-2026",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
@@ -322,12 +322,12 @@
       }
     },
     {
-      "id": "ENG-C5-2026-12-10-0500",
+      "id": "ENG-C5-2026-12-11-0500",
       "subject_code": "ENG-C5",
       "subject": "Bahasa Inggris",
       "grade": "Paket C (Setara SMA) | Tingkat 5",
       "period": "PAS-2026",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "start_time": "05:00",
       "end_time": "23:59",
       "duration_minutes": 90,
@@ -340,12 +340,12 @@
       }
     },
     {
-      "id": "ENG-6-2026-12-10-0700",
+      "id": "ENG-6-2026-12-11-0700",
       "subject_code": "ENG-6",
       "subject": "Bahasa Inggris",
       "grade": "Paket C (Setara SMA) | Tingkat 6",
       "period": "PAS-2026",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
