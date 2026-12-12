@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-12T05:57:39.757Z",
+  "generated_at": "2026-12-12T06:11:27.794Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -376,13 +376,13 @@
       }
     },
     {
-      "id": "IPA-C5-2026-12-12-1340",
+      "id": "IPA-C5-2026-12-12-1415",
       "subject_code": "IPA-C5",
       "subject": "Ilmu Pengetahuan Alam",
       "grade": "Paket C (Setara SMA) | Tingkat 5",
       "period": "PAS-2026",
       "date": "2026-12-12",
-      "start_time": "13:40",
+      "start_time": "14:15",
       "end_time": "23:59",
       "duration_minutes": 90,
       "active": false,
