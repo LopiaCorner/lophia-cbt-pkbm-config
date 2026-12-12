@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-12T13:31:07.281Z",
+  "generated_at": "2026-12-12T13:35:53.223Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -174,7 +174,7 @@
       "prefill": {
         "name": "entry.438642958",
         "number": "entry.186087127",
-        "class": "entry.1520282226"
+        "class": "entry.55677204"
       }
     },
     {
