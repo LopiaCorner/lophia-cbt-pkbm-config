@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-12T02:43:41.246Z",
+  "generated_at": "2026-12-12T02:48:04.418Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -34,8 +34,8 @@
       }
     },
     {
-      "id": "BIN-B4-2026-12-12-0700",
-      "subject_code": "BIN-B4",
+      "id": "BINA-B4-2026-12-12-0700",
+      "subject_code": "BINA-B4",
       "subject": "Bahasa Indonesia",
       "grade": "Paket B (Setara SMP) | Tingkat 4",
       "period": "PAS-2026",
@@ -43,7 +43,7 @@
       "start_time": "07:00",
       "end_time": "23:59",
       "duration_minutes": 90,
-      "active": false,
+      "active": true,
       "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSc96AP2jTDDlUCsOjyQonQ5AiRWSTUD8yhpv6tIgALZ22lyTA/viewform",
       "prefill": {
         "name": "entry.10990358",
