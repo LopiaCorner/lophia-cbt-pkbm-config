@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-12T00:52:34.144Z",
+  "generated_at": "2026-12-12T02:30:25.915Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -322,8 +322,8 @@
       }
     },
     {
-      "id": "ENG-C5-2026-12-12-0700",
-      "subject_code": "ENG-C5",
+      "id": "BING-C5-2026-12-12-0700",
+      "subject_code": "BING-C5",
       "subject": "Bahasa Inggris",
       "grade": "Paket C (Setara SMA) | Tingkat 5",
       "period": "PAS-2026",
@@ -340,8 +340,8 @@
       }
     },
     {
-      "id": "ENG-6-2026-12-12-0700",
-      "subject_code": "ENG-6",
+      "id": "BING-6-2026-12-12-0700",
+      "subject_code": "BING-6",
       "subject": "Bahasa Inggris",
       "grade": "Paket C (Setara SMA) | Tingkat 6",
       "period": "PAS-2026",
