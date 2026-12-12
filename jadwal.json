@@ -3,7 +3,7 @@
   "edition": "FREE EDUCATION",
   "schema_version": "1.0",
   "version": "2.2",
-  "generated_at": "2026-12-11T07:50:24.753Z",
+  "generated_at": "2026-12-12T00:51:10.006Z",
   "timezone": "Asia/Makassar",
   "school": {
     "npsn": "P9970396",
@@ -286,8 +286,8 @@
       }
     },
     {
-      "id": "SENI-C5-2026-12-11-0700",
-      "subject_code": "SENI-C5",
+      "id": "SB-C5-2026-12-11-0700",
+      "subject_code": "SB-C5",
       "subject": "Seni dan Budaya",
       "grade": "Paket C (Setara SMA) | Tingkat 5",
       "period": "PAS-2026",
